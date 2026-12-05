@@ -1,25 +1,25 @@
 class Issuectl < Formula
   desc "AI-first CLI for managing markdown-based issues with YAML frontmatter"
   homepage "https://github.com/jarimustonen/issuectl"
-  version "0.23.1"
+  version "0.23.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.1/issuectl-aarch64-apple-darwin.tar.xz"
-      sha256 "9c79c6b99b2f9c4b96d84a1e2e7ff22b523f03c20566bc07f4136c77f78cd946"
+      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.2/issuectl-aarch64-apple-darwin.tar.xz"
+      sha256 "051418584a0153d966fb99d18c6c423515512be30202a13f8e952bc76ba4f7e1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.1/issuectl-x86_64-apple-darwin.tar.xz"
-      sha256 "322d2b923782a2b30831858cb97961896087cb3991175ded23b2ebc17962d543"
+      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.2/issuectl-x86_64-apple-darwin.tar.xz"
+      sha256 "0e547faeb180c16add190fa308c237b409833d759241607a7a5bd2a6614ff296"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.1/issuectl-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "3f3632323d200a821d0c0771a7cf88df550b3ba72bdc42830a3e2906aadc8716"
+      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.2/issuectl-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "6bb85698edd55108f2e455d92293b310defab3bff5fbf9e51f5e4c3f8c51a2b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.1/issuectl-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "b28c3ac4b34c71f1a378ade3d201e50dd2d709c9c2f469d50eeafc00a2d70a38"
+      url "https://github.com/jarimustonen/issuectl/releases/download/v0.23.2/issuectl-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9615559bf3a985871689669211f7f80b05f80f5d75d6a6b2f720ae4c62726691"
     end
   end
   license "MIT"
